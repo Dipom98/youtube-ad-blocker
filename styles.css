@@ -1,0 +1,24 @@
+/* Cosmetic ad hiding — active only when data-yt-adblocker="on" */
+html[data-yt-adblocker="on"] ytd-ad-slot-renderer,
+html[data-yt-adblocker="on"] ytd-in-feed-ad-layout-renderer,
+html[data-yt-adblocker="on"] ytd-banner-promo-renderer,
+html[data-yt-adblocker="on"] ytd-statement-banner-renderer,
+html[data-yt-adblocker="on"] ytd-promoted-sparkles-web-renderer,
+html[data-yt-adblocker="on"] ytd-promoted-sparkles-text-search-renderer,
+html[data-yt-adblocker="on"] ytd-display-ad-renderer,
+html[data-yt-adblocker="on"] ytd-companion-slot-renderer,
+html[data-yt-adblocker="on"] ytd-action-companion-ad-renderer,
+html[data-yt-adblocker="on"] ytd-video-masthead-ad-v3-renderer,
+html[data-yt-adblocker="on"] ytd-primetime-promo-renderer,
+html[data-yt-adblocker="on"] ytd-brand-video-singleton-renderer,
+html[data-yt-adblocker="on"] ytd-brand-video-shelf-renderer,
+html[data-yt-adblocker="on"] #masthead-ad,
+html[data-yt-adblocker="on"] #player-ads,
+html[data-yt-adblocker="on"] #offer-module,
+html[data-yt-adblocker="on"] ytd-rich-item-renderer:has(ytd-ad-slot-renderer),
+html[data-yt-adblocker="on"] ytd-rich-section-renderer:has(ytd-statement-banner-renderer, ytd-banner-promo-renderer),
+html[data-yt-adblocker="on"] .ytp-ad-overlay-container,
+html[data-yt-adblocker="on"] .ytp-ad-text-overlay,
+html[data-yt-adblocker="on"] .ytp-ad-image-overlay {
+  display: none !important;
+}

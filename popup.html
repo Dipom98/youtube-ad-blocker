@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YT Shield</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="card">
+    <header class="header">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="YT Shield logo" class="logo">
+        <div>
+          <h1 class="title">YT Shield</h1>
+          <p class="subtitle">YouTube Ad Blocker</p>
+        </div>
+      </div>
+      <span id="statusBadge" class="status-badge active">Active</span>
+    </header>
+
+    <section class="control-row">
+      <div class="control-copy">
+        <span class="control-label">Ad Protection</span>
+        <span id="controlHint" class="control-hint">Blocking video, feed &amp; banner ads</span>
+      </div>
+      <label class="switch" aria-label="Toggle YouTube Ad Blocker">
+        <input type="checkbox" id="toggleSwitch" checked>
+        <span class="slider"></span>
+      </label>
+    </section>
+
+    <section class="stats-box">
+      <div>
+        <div class="stats-label">Ads Blocked / Skipped</div>
+        <div id="blockedCount" class="stats-value">0</div>
+      </div>
+      <button id="resetBtn" class="reset-btn" type="button">Reset</button>
+    </section>
+
+    <footer class="footer">
+      <p>Reload open YouTube tabs after toggling if an active video still shows preloaded ads.</p>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
